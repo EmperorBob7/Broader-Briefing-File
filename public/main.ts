@@ -189,7 +189,7 @@ async function login() {
     });
     const data = await response.json();
     if (response.status == 200) {
-        $id("modalCloseButton").click();
+        $id("loginModalCloseButton").click();
         makeToast(data.msg, "alert-success", 2);
         getJWT();
     } else {
@@ -216,7 +216,7 @@ async function register() {
     });
     const data = await response.json();
     if (response.status == 200) {
-        $id("modalRegisterCloseButton").click();
+        $id("registerModalCloseButton").click();
         makeToast(data.msg, "alert-success", 2);
         makeToast("Attempting Login", "alert-warning", 2);
 
